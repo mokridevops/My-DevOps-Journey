@@ -25,6 +25,15 @@ Freestyle job:
 
 <img width="883" height="518" alt="image" src="https://github.com/user-attachments/assets/f9cdc3ff-e806-4784-8e7e-bbf850b70450" />
 
+Pipeline project:
+
+<img width="832" height="533" alt="image" src="https://github.com/user-attachments/assets/2d9bcc8f-54e2-4dbb-abdc-f9be6d718268" />
+## Imp Notes:
+
+Many projects are in freestyle, and the companies are scared to touch to change the freestyle projects as - they don't want their freestyle CICD pipelines to fail.
+
+Some companies are migrating from freestyle to pipeline projects for reusability as the code can be kept in Git and the Git Repo can be mentioned in Pipeline project, through this the pipeline code can be tracked, version controlled, History can be maintained and the code can be reused.
+
 
 <img width="1813" height="358" alt="image" src="https://github.com/user-attachments/assets/db6768bd-f2ec-4561-ab29-453bf2924f44" />
 
