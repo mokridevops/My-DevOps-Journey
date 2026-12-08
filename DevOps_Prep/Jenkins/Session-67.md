@@ -17,6 +17,10 @@ pwd: admin
 <img width="736" height="436" alt="image" src="https://github.com/user-attachments/assets/a0c451e9-fca9-4eac-9308-e7ef9897e7cd" />
 <img width="455" height="365" alt="image" src="https://github.com/user-attachments/assets/519785b2-feba-481d-960b-a1d10998273e" />
 
+<img width="931" height="500" alt="image" src="https://github.com/user-attachments/assets/3236f6a9-e60a-4775-995f-0680265b35a6" />
+
+<img width="946" height="527" alt="image" src="https://github.com/user-attachments/assets/38d40546-c579-4eac-b209-b66de1fb319a" />
+
 
 <img width="1813" height="358" alt="image" src="https://github.com/user-attachments/assets/db6768bd-f2ec-4561-ab29-453bf2924f44" />
 
