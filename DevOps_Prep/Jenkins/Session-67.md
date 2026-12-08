@@ -28,6 +28,7 @@ Freestyle job:
 Pipeline project:
 
 <img width="832" height="533" alt="image" src="https://github.com/user-attachments/assets/2d9bcc8f-54e2-4dbb-abdc-f9be6d718268" />
+
 ## Imp Notes:
 
 Many projects are in freestyle, and the companies are scared to touch to change the freestyle projects as - they don't want their freestyle CICD pipelines to fail.
