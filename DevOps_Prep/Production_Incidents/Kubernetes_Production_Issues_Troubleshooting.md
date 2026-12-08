@@ -18,7 +18,8 @@ We can test this in KLLRCODA:
 
   vi pod-pending.yaml
   copy and paste the above manifest.yaml file in pod-pending.yaml file
-<img width="556" height="444" alt="image" src="https://github.com/user-attachments/assets/d3c803af-af18-4519-8094-1e5b8f400347" />
+  <img width="769" height="956" alt="image" src="https://github.com/user-attachments/assets/1ae33e4d-1e11-4a7d-8f57-93f080825693" />
+
 
   you can apply this manifest file:
   kubectl apply -f pod-pending.yaml
