@@ -21,6 +21,10 @@ pwd: admin
 
 <img width="946" height="527" alt="image" src="https://github.com/user-attachments/assets/38d40546-c579-4eac-b209-b66de1fb319a" />
 
+Freestyle job:
+
+<img width="883" height="518" alt="image" src="https://github.com/user-attachments/assets/f9cdc3ff-e806-4784-8e7e-bbf850b70450" />
+
 
 <img width="1813" height="358" alt="image" src="https://github.com/user-attachments/assets/db6768bd-f2ec-4561-ab29-453bf2924f44" />
 
