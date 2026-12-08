@@ -7,6 +7,15 @@
 
 <img width="504" height="51" alt="image" src="https://github.com/user-attachments/assets/c3a0de5b-84bd-4ef8-88e9-a50fb11962bd" />
 
+<img width="857" height="516" alt="image" src="https://github.com/user-attachments/assets/42fa73be-b2b4-41e7-81ea-3cd64384f15f" />
+
+
+<img width="734" height="440" alt="image" src="https://github.com/user-attachments/assets/2d46ca4a-2124-427b-9446-0524598c3ea2" />
+
+pwd: admin
+
+<img width="736" height="436" alt="image" src="https://github.com/user-attachments/assets/a0c451e9-fca9-4eac-9308-e7ef9897e7cd" />
+<img width="455" height="365" alt="image" src="https://github.com/user-attachments/assets/519785b2-feba-481d-960b-a1d10998273e" />
 
 
 <img width="1813" height="358" alt="image" src="https://github.com/user-attachments/assets/db6768bd-f2ec-4561-ab29-453bf2924f44" />
