@@ -349,7 +349,23 @@ We got all these metrics, now we have to configure QUALITY GATES
 
 <img width="1804" height="412" alt="image" src="https://github.com/user-attachments/assets/3f8ad40b-611f-4fb6-8264-d5998dd3b37f" />
 
+<img width="612" height="225" alt="image" src="https://github.com/user-attachments/assets/b023078e-21e5-43b2-a906-25061c1f3108" />
+
+
 <img width="1886" height="911" alt="image" src="https://github.com/user-attachments/assets/00fb6c3e-7a0a-4a8c-a2cf-1fd080e620ca" />
+
+
+<img width="1897" height="932" alt="image" src="https://github.com/user-attachments/assets/1ffd9998-c344-4a38-a24d-eb09dea2788c" />
+
+
+<img width="1887" height="937" alt="image" src="https://github.com/user-attachments/assets/84c30085-3b1b-4af4-b944-34e0da4eb75b" />
+
+<img width="1840" height="776" alt="image" src="https://github.com/user-attachments/assets/9ad83bcc-7a55-4c91-8cbb-e8dcdfac62ac" />
+
+
+<img width="1888" height="883" alt="image" src="https://github.com/user-attachments/assets/a92ce97b-bd5a-4141-a4a1-051aaa75cb11" />
+
+
 
 
 
