@@ -319,6 +319,48 @@ spec:
 <img width="835" height="432" alt="image" src="https://github.com/user-attachments/assets/5dcfa122-0460-4a1c-8265-f3d161e8938e" />
 
 
+Now, lets run the pipeline for SonarQube Analysis:
+
+<img width="1787" height="964" alt="image" src="https://github.com/user-attachments/assets/0d2e9351-8f89-45b3-a915-404511e0f643" />
+
+<img width="1872" height="897" alt="image" src="https://github.com/user-attachments/assets/f1473537-4ba7-48b6-94c5-772091dbc172" />
+<img width="1888" height="905" alt="image" src="https://github.com/user-attachments/assets/0bbc3dba-60fa-4ceb-a6c7-05ca90224412" />
+
+is analyzing the code and sending it to sonarqube server
+
+<img width="1827" height="785" alt="image" src="https://github.com/user-attachments/assets/7e0afa75-fc7f-4f1d-9f9f-dbb583c711c7" />
+
+
+<img width="1903" height="944" alt="image" src="https://github.com/user-attachments/assets/a8a3b15e-d756-45a7-bba8-05140655300c" />
+
+
+<img width="1896" height="973" alt="image" src="https://github.com/user-attachments/assets/d5efed46-bfa8-4bb7-8dd6-75ba9934bc84" />
+
+<img width="1895" height="885" alt="image" src="https://github.com/user-attachments/assets/9196d345-86a1-4f91-908f-88ae952679d4" />
+<img width="1879" height="965" alt="image" src="https://github.com/user-attachments/assets/06e48e65-12f2-4dc0-b5e0-ad776427ab60" />
+<img width="1891" height="936" alt="image" src="https://github.com/user-attachments/assets/96b5a709-2f88-400e-96e3-b35d21c03f72" />
+
+if pipeline fails, developers will get a slack notification, and developers will check the notification and come and try to fix the sonarqube issues reported
+
+<img width="1889" height="817" alt="image" src="https://github.com/user-attachments/assets/83d4697d-b881-4f33-b224-3571317d67ea" />
+
+We got all these metrics, now we have to configure QUALITY GATES
+
+
+<img width="1804" height="412" alt="image" src="https://github.com/user-attachments/assets/3f8ad40b-611f-4fb6-8264-d5998dd3b37f" />
+
+<img width="1886" height="911" alt="image" src="https://github.com/user-attachments/assets/00fb6c3e-7a0a-4a8c-a2cf-1fd080e620ca" />
+
+
+
+
+
+
+
+
+
+
+
 
 
 
