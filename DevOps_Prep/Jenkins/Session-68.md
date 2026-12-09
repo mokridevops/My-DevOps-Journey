@@ -366,6 +366,38 @@ We got all these metrics, now we have to configure QUALITY GATES
 <img width="1888" height="883" alt="image" src="https://github.com/user-attachments/assets/a92ce97b-bd5a-4141-a4a1-051aaa75cb11" />
 
 
+<img width="1891" height="868" alt="image" src="https://github.com/user-attachments/assets/a1052f0f-c3b8-4905-abf1-017d0dda74e6" />
+
+
+<img width="1894" height="891" alt="image" src="https://github.com/user-attachments/assets/c0c6bfe9-3037-4861-8f89-959208d5f793" />
+
+
+
+<img width="1881" height="866" alt="image" src="https://github.com/user-attachments/assets/48db83cd-11af-4a52-a581-8f7b4b534d3c" />
+
+We need to set this as Default
+
+
+Now, lets run the pipeline again
+
+<img width="1869" height="868" alt="image" src="https://github.com/user-attachments/assets/e2dcec50-8aea-45b6-a8cd-36c72cce9791" />
+
+<img width="1889" height="875" alt="image" src="https://github.com/user-attachments/assets/371aa94a-d14d-4292-bc95-2901c47c40a9" />
+
+<img width="1857" height="873" alt="image" src="https://github.com/user-attachments/assets/f91d3833-3330-46d6-8a57-07d21aafa1d2" />
+
+<img width="1848" height="873" alt="image" src="https://github.com/user-attachments/assets/6aff9851-aa80-48c4-b6f9-27f5af6ffc35" />
+
+
+<img width="1880" height="947" alt="image" src="https://github.com/user-attachments/assets/3084f603-161e-4371-b106-3f1c94ebfcc2" />
+
+even though the sonarqube analysis shows the quality gates as failed, the pipeline shows as passed for SonarQubeAnalyis - why? because we created the quality gates, but we never checked it in our pipeline to fail the pipeline
+
+
+
+
+
+
 
 
 
