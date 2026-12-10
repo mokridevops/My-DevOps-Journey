@@ -30,4 +30,12 @@ Dependency/Library Checks:
 <img width="1276" height="965" alt="image" src="https://github.com/user-attachments/assets/91b9d6a8-a038-42a7-a560-040c2fe69f99" />
 
 
+In the dependencies we have to check if there are any vulnerabilities 
+
+<img width="1856" height="953" alt="image" src="https://github.com/user-attachments/assets/fd796203-d126-4f6f-8848-5e3cef9babd5" />
+
+<img width="1787" height="868" alt="image" src="https://github.com/user-attachments/assets/ecb0a6a2-75ce-42b1-b14e-1f6587ba5f2a" />
+
+ 
+
 
