@@ -128,6 +128,54 @@ Jenkins Shared Library:
  <img width="1726" height="1001" alt="image" src="https://github.com/user-attachments/assets/e8ec0f3b-4bd3-4683-aa6b-c8ec90402d14" />
 
  
+<img width="1726" height="1001" alt="image" src="https://github.com/user-attachments/assets/a3d2654f-50ca-40a4-a6e0-7c708a749f2a" />
+
+<img width="1347" height="888" alt="image" src="https://github.com/user-attachments/assets/f3a1c3b8-078d-4afc-9375-5076af5d2cac" />
+
+now, if i want to write the pipeline for nodejs for eks deployment?
+
+nodejsEKSPipeline.groovy
+
+<img width="1795" height="957" alt="image" src="https://github.com/user-attachments/assets/62c07750-d358-4b7a-81cb-b6643c72f41c" />
+
+If we want to write pipelines for any branch - we should construct - multibranch pipeline
+
+<img width="1558" height="943" alt="image" src="https://github.com/user-attachments/assets/f8aee7af-ae2c-4992-970b-be90085e79fe" />
+
+
+when we select Multibranch pipeline, Jenkins will scan all the branches
+
+<img width="1054" height="884" alt="image" src="https://github.com/user-attachments/assets/276af5b8-7669-4e09-ac20-0427c98e0d8b" />
+
+<img width="1745" height="949" alt="image" src="https://github.com/user-attachments/assets/d895d95c-b732-451f-ac30-1606d53b19b3" />
+
+<img width="1745" height="949" alt="image" src="https://github.com/user-attachments/assets/9881d5b1-05f1-4314-828d-0caac9465a2a" />
+
+<img width="1332" height="969" alt="image" src="https://github.com/user-attachments/assets/f98127a8-d21e-4f0f-b778-fb831e684956" />
+
+<img width="1876" height="946" alt="image" src="https://github.com/user-attachments/assets/74228167-89db-45c1-9e9f-e95922236b7b" />
+
+we only have main branch as of now
+
+<img width="1256" height="841" alt="image" src="https://github.com/user-attachments/assets/ab49c6a3-20d8-4f56-ab6f-214ae942c264" />
+
+
+<img width="1376" height="814" alt="image" src="https://github.com/user-attachments/assets/3b58b21a-d24a-4c54-873c-16620cc16f58" />
+
+<img width="1100" height="124" alt="image" src="https://github.com/user-attachments/assets/85f9eb5d-e301-4e66-9dd4-3eb31ce83ab2" />
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
