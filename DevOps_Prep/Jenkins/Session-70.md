@@ -1,1 +1,134 @@
 
+Docker image scan:
+==================
+
+Base OS must be scanned and image must also me scanned, as it might also have vulnerabilities
+
+<img width="1304" height="933" alt="image" src="https://github.com/user-attachments/assets/0e787199-e3dc-4538-b7c8-985a0bd5a4cd" />
+
+
+Trivy:
+=======
+<img width="1868" height="938" alt="image" src="https://github.com/user-attachments/assets/42902b5a-b825-4b65-ac87-f9768ea97d8f" />
+
+
+<img width="827" height="156" alt="image" src="https://github.com/user-attachments/assets/1b02a441-08cd-4d3c-84a9-eee7ded2849d" />
+
+<img width="1701" height="62" alt="image" src="https://github.com/user-attachments/assets/94d476db-767b-449a-bffe-48849a128f68" />
+
+<img width="1731" height="532" alt="image" src="https://github.com/user-attachments/assets/1548ea76-a866-4415-87b7-f1701bb815be" />
+
+ <img width="1630" height="815" alt="image" src="https://github.com/user-attachments/assets/885576c6-91f1-40ce-8611-68681c258a6b" />
+
+ <img width="1666" height="430" alt="image" src="https://github.com/user-attachments/assets/5550d97a-05cd-4dde-a031-11e51102165b" />
+
+<img width="1391" height="67" alt="image" src="https://github.com/user-attachments/assets/00af0fea-39f0-48ae-8f29-3d236cb089b6" />
+
+
+<img width="1666" height="791" alt="image" src="https://github.com/user-attachments/assets/f23a6ac8-304d-4417-b4a5-75daa23d1b14" />
+
+<img width="1664" height="874" alt="image" src="https://github.com/user-attachments/assets/1e2312ce-9f93-4e73-b51e-761429eea196" />
+
+<img width="1681" height="807" alt="image" src="https://github.com/user-attachments/assets/79f049ff-ebaa-44ce-a6a2-410197c68503" />
+
+exit-code is 1 - then pipeline will fail
+
+<img width="1674" height="604" alt="image" src="https://github.com/user-attachments/assets/3e94aa19-62ae-453b-839f-d4feff5d7de1" />
+
+no issues in docker file
+
+<img width="1451" height="888" alt="image" src="https://github.com/user-attachments/assets/bf50071f-7d79-4c08-8aa9-2b77452081e5" />
+
+
+<img width="1907" height="949" alt="image" src="https://github.com/user-attachments/assets/09e1c79f-9144-40c4-b036-bfec2f7367a2" />
+
+present issues are there in baseOS
+
+
+lets write the pipeline:
+
+We write it after Docker image is build:
+
+<img width="1888" height="967" alt="image" src="https://github.com/user-attachments/assets/1c81240d-f2fe-4e38-be0c-f0b2000a3ef8" />
+
+
+<img width="1912" height="965" alt="image" src="https://github.com/user-attachments/assets/b82435c9-a1bc-423a-bfad-8dda1ebf3ea4" />
+
+
+lets create a new build:
+
+<img width="1906" height="1003" alt="image" src="https://github.com/user-attachments/assets/babe6bd5-d8b0-49dc-a82d-a1195fb635b3" />
+
+
+<img width="1902" height="958" alt="image" src="https://github.com/user-attachments/assets/0a449ee8-bee0-4dd4-8743-26f17a2ab1fe" />
+
+lets do ECR image push after the scan is successful
+
+<img width="1902" height="958" alt="image" src="https://github.com/user-attachments/assets/0bcf2802-c7c7-46fb-9d5e-4d1554f39658" />
+
+
+
+<img width="1905" height="998" alt="image" src="https://github.com/user-attachments/assets/7c94fa2f-ee8b-4d06-8423-6487b742d7f2" />
+
+
+<img width="1893" height="956" alt="image" src="https://github.com/user-attachments/assets/eee0585f-8689-4196-9863-55a8264d5bf8" />
+
+<img width="1873" height="952" alt="image" src="https://github.com/user-attachments/assets/f8fd6851-6892-4057-b4d1-b86206ec96f1" />
+
+
+we didn't install these packages in the OS: libcrypto3, libssl3
+
+so, what we can do is to update to next version of the OS
+
+lets go to dockerhub and find out if there is any next version:
+
+<img width="1857" height="931" alt="image" src="https://github.com/user-attachments/assets/b81796ff-2f12-44c3-b321-68dc0d1600f2" />
+
+
+
+we have 3.22 and 3.23, we are using 3.22 currently, lets try to use 3.23
+
+
+
+<img width="1406" height="920" alt="image" src="https://github.com/user-attachments/assets/3939dcec-c271-4552-b50f-bb89319ed372" />
+
+
+
+<img width="1906" height="945" alt="image" src="https://github.com/user-attachments/assets/33d0f92a-9dcd-4d08-88d9-1a41fde4bf02" />
+
+
+
+
+for 3.23 also we go these two issues
+<img width="1871" height="867" alt="image" src="https://github.com/user-attachments/assets/2be40601-2be0-48bc-bc83-4c52d97420b3" />
+
+then lets do:
+
+apk update && apk upgrade --no-cache && \
+
+<img width="1073" height="679" alt="image" src="https://github.com/user-attachments/assets/c496edb3-8c4b-4cd4-9083-8bd8f76e0270" />
+
+<img width="1875" height="896" alt="image" src="https://github.com/user-attachments/assets/49471b42-1b9f-4687-91ca-38a12620cb10" />
+
+<img width="1635" height="869" alt="image" src="https://github.com/user-attachments/assets/c605576f-0a96-42d3-9bd2-4161169a3751" />
+
+
+
+
+Jenkins Shared Library:
+=======================
+
+<img width="882" height="422" alt="image" src="https://github.com/user-attachments/assets/1716e3ee-c5da-4a00-8849-bf915a90ca6b" />
+
+ <img width="1678" height="525" alt="image" src="https://github.com/user-attachments/assets/2bcf83d3-ee06-4820-91e1-ac94533a09fe" />
+
+
+ <img width="1024" height="614" alt="image" src="https://github.com/user-attachments/assets/4bcfee3c-9128-4939-83e2-ee3c999300d7" />
+
+ <img width="1726" height="1001" alt="image" src="https://github.com/user-attachments/assets/e8ec0f3b-4bd3-4683-aa6b-c8ec90402d14" />
+
+ 
+
+
+
+
