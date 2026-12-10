@@ -37,5 +37,28 @@ In the dependencies we have to check if there are any vulnerabilities
 <img width="1787" height="868" alt="image" src="https://github.com/user-attachments/assets/ecb0a6a2-75ce-42b1-b14e-1f6587ba5f2a" />
 
  
+<img width="1631" height="928" alt="image" src="https://github.com/user-attachments/assets/d47e3535-742b-4bba-96c7-06ffd9786e43" />
+
+<img width="1891" height="975" alt="image" src="https://github.com/user-attachments/assets/680c8e1c-3875-476b-9fe1-325bb0c93302" />
+
+<img width="1903" height="962" alt="image" src="https://github.com/user-attachments/assets/eddb89b4-55fd-4161-8864-eb8775ea1f97" />
+
+<img width="1917" height="974" alt="image" src="https://github.com/user-attachments/assets/ba1a5e30-a96a-4b47-bb90-039193777680" />
+
+
+<img width="1905" height="994" alt="image" src="https://github.com/user-attachments/assets/dfdfaec0-56c0-4928-b914-42eb0cf71d0e" />
+
+<img width="1463" height="876" alt="image" src="https://github.com/user-attachments/assets/f13a60ce-3e78-4740-9ea4-dd927644afd5" />
+
+<img width="1435" height="403" alt="image" src="https://github.com/user-attachments/assets/0ea93962-30e2-440e-834f-185b89fb0d01" />
+
+
+
+this is a rest api call - to get any critical vulnerablities in the dependencies used, queried to the NVD database.
+
+
+
+
+
 
 
