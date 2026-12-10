@@ -20,3 +20,4 @@ after submitting the CR - Change Request, we get CR number
 
 <img width="1814" height="274" alt="image" src="https://github.com/user-attachments/assets/6160b87a-a04a-4f36-b639-ef49f7f28373" />
 
+<img width="861" height="382" alt="image" src="https://github.com/user-attachments/assets/80f2e1af-03af-4e1e-b971-da37194feade" />
