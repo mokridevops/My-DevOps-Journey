@@ -2,12 +2,12 @@
 Git:
 ====
 
-Create repo
-clone repo
-adding files
-adding files to stagging/temp area; commit to local repo; push to remote repo;
-pull the changes
-add origin
+Create repo <br>
+clone repo <br>
+adding files <br>
+adding files to stagging/temp area; commit to local repo; push to remote repo; <br>
+pull the changes <br>
+add origin <br>
 
 
 branch:
