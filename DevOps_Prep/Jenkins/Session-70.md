@@ -164,14 +164,56 @@ we only have main branch as of now
 
 <img width="1100" height="124" alt="image" src="https://github.com/user-attachments/assets/85f9eb5d-e301-4e66-9dd4-3eb31ce83ab2" />
 
+<img width="1016" height="270" alt="image" src="https://github.com/user-attachments/assets/43f95115-b48b-4ce8-882d-fb461b04c8af" />
+
+
+<img width="1325" height="582" alt="image" src="https://github.com/user-attachments/assets/0d4e3764-acf2-4425-b512-9e8ebc8ee58a" />
+
+<img width="1183" height="329" alt="image" src="https://github.com/user-attachments/assets/55f0a792-36d0-419b-90c2-c53497ae4e44" />
+
+<img width="1367" height="202" alt="image" src="https://github.com/user-attachments/assets/844ec7f3-5e79-4d88-b989-813268b9d7bf" />
 
 
 
+<img width="1679" height="974" alt="image" src="https://github.com/user-attachments/assets/498603c5-29ac-446d-9635-7bdbc95eb9bd" />
+
+
+we have lot of environment variables in Jenkins, we can use them, lets try to print all the environment variables in jenkins
+
+<img width="1615" height="940" alt="image" src="https://github.com/user-attachments/assets/c3f2fcef-43df-47e4-aa0c-be14b7f8d92b" />
 
 
 
+<img width="1483" height="951" alt="image" src="https://github.com/user-attachments/assets/10fd5bf6-e2f7-4a31-8770-82b3d45b2867" />
 
 
+
+<img width="1555" height="971" alt="image" src="https://github.com/user-attachments/assets/bc57b49f-e681-47bf-873c-7099c87f9e1d" />
+
+all these are jenkins environment variables
+
+<img width="1875" height="964" alt="image" src="https://github.com/user-attachments/assets/e79cbad8-e750-4053-8144-27f3ef7a702d" />
+
+
+<img width="1428" height="922" alt="image" src="https://github.com/user-attachments/assets/277698f3-4b55-424c-bd71-75b208357691" />
+
+<img width="1864" height="991" alt="image" src="https://github.com/user-attachments/assets/611835bf-988d-41cd-955c-b28d1758f416" />
+
+<img width="1624" height="944" alt="image" src="https://github.com/user-attachments/assets/cd3386fe-a027-43e2-8dc1-2096abec032b" />
+
+<img width="1859" height="858" alt="image" src="https://github.com/user-attachments/assets/21a3358d-e8d8-4d19-bcca-63dd9a624274" />
+<img width="1047" height="681" alt="image" src="https://github.com/user-attachments/assets/cd4d1145-170b-495b-acb2-9d5cdd3b58cd" />
+
+<img width="1886" height="878" alt="image" src="https://github.com/user-attachments/assets/d1192c4e-8b51-4915-b5df-9c821aefdaa0" />
+
+<img width="1901" height="937" alt="image" src="https://github.com/user-attachments/assets/23b92a04-0bbc-40ec-915a-05d7f404f38b" />
+
+<img width="1313" height="785" alt="image" src="https://github.com/user-attachments/assets/f4356e14-3535-46fd-a42c-f10e4c8d57cc" />
+
+
+<img width="1800" height="857" alt="image" src="https://github.com/user-attachments/assets/5ff9d134-9006-43ba-8334-60640f300a92" />
+
+<img width="1890" height="842" alt="image" src="https://github.com/user-attachments/assets/737c504f-ace8-4f01-94d4-7b18f1e07d3f" />
 
 
 
